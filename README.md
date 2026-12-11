@@ -1,53 +1,66 @@
-Sistema de Control de Acceso - Villa El Ensueño
+# SISTEMA DE CONTROL DE INGRESOS Y SALIDAS
+## Villa El Ensueño
 
-Descripción
+### 1. Descripción del proyecto
 
-Sistema web desarrollado como proyecto de título para apoyar la gestión y el control de acceso de residentes, visitas y personal externo en una comunidad residencial.
+Aplicación web desarrollada como proyecto de título para el control y registro de ingresos y salidas de personas en Villa El Ensueño.
 
-El proyecto busca digitalizar y mejorar el registro de ingresos y salidas, facilitando la consulta y administración de la información.
+El sistema permite gestionar los movimientos de acceso, consultar registros y administrar información relacionada con viviendas, personas y autorizaciones de trabajos.
 
-Tecnologías utilizadas
+### 2. Tecnologías utilizadas
 
-Python
+- Python
+- Django
+- SQLite
+- HTML
+- CSS
+- JavaScript
 
-Django
+### 3. Funcionalidades principales
 
-SQLite
+- Registro de ingresos de personas.
+- Registro de salidas.
+- Consulta de movimientos registrados.
+- Administración de viviendas y personas.
+- Gestión de autorizaciones de trabajos mediante el panel administrativo de Django.
 
-HTML
+### 4. Requisitos
 
-CSS
+- Python instalado.
+- Dependencias incluidas en el archivo requirements.txt.
 
-JavaScript
+### 5. Instalación y ejecución 
 
-Módulos del sistema
+1. Descomprimir la carpeta del proyecto.
+2. Abrir una terminal dentro de la carpeta principal.
+3. Crear un entorno virtual:
 
-Residentes: gestión de la información de los residentes.
+   `python -m venv .venv`
 
-Accesos: registro y consulta de ingresos y salidas.
+4. Activar el entorno virtual:
 
-Autorizaciones: gestión de autorizaciones de acceso.
+   ` .venv\Scripts\activate`
 
-Los módulos y funcionalidades se encuentran sujetos al avance de desarrollo del proyecto.
+5. Instalar las dependencias:
 
-Instalación y ejecución
+   `pip install -r requirements.txt`
 
-Clonar o descargar el repositorio.
+6. Ejecutar las migraciones:
 
-Crear un entorno virtual de Python.
+   `python manage.py migrate`
 
-Instalar las dependencias desde requirements.txt.
+7. Iniciar el servidor:
 
-Configurar la base de datos.
+   `python manage.py runserver`
 
-Ejecutar las migraciones de Django cuando corresponda.
+8. Abrir el navegador e ingresar a:
 
-Iniciar el servidor local con python manage.py runserver.
+   `http://127.0.0.1:8000/`
 
-Estado del proyecto
+### 6. Base de datos
 
-Proyecto en desarrollo, presentado como avance académico para revisión.
+El proyecto utiliza SQLite como sistema de almacenamiento de información.
 
-Autor
+### 7. Autor
 
-Matías Retamales
+Proyecto desarrollado como parte del proceso de titulación de Técnico de Nivel Superior en Programación.
