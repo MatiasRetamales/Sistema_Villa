@@ -29,7 +29,7 @@ El sistema permite gestionar los movimientos de acceso, consultar registros y ad
 - Python instalado.
 - Dependencias incluidas en el archivo requirements.txt.
 
-### 5. Instalación y ejecución 
+### 5. Instalación y ejecución
 
 1. Descomprimir la carpeta del proyecto.
 2. Abrir una terminal dentro de la carpeta principal.
@@ -39,7 +39,7 @@ El sistema permite gestionar los movimientos de acceso, consultar registros y ad
 
 4. Activar el entorno virtual:
 
-   ` .venv\Scripts\activate`
+   `.venv\Scripts\activate`
 
 5. Instalar las dependencias:
 
@@ -61,6 +61,28 @@ El sistema permite gestionar los movimientos de acceso, consultar registros y ad
 
 El proyecto utiliza SQLite como sistema de almacenamiento de información.
 
-### 7. Autor
+La base de datos se encuentra en el archivo `db.sqlite3`, incluido en la entrega.
+
+### 7. Acceso al panel administrativo
+
+El sistema dispone de un panel administrativo desarrollado con Django, desde el cual se pueden gestionar los registros y datos del sistema.
+
+Para acceder, ingresar a:
+
+`http://127.0.0.1:8000/admin/`
+
+**Credenciales de acceso de prueba:**
+
+- Usuario: `admin`
+- Contraseña: `admin123`
+
+Estas credenciales permiten ingresar al panel administrativo y realizar pruebas de gestión de datos.
+
+### 8. Autor
 
 Proyecto desarrollado como parte del proceso de titulación de Técnico de Nivel Superior en Programación.
+
+
+
+
+
